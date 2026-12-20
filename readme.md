@@ -48,6 +48,7 @@ Canva is templates plus a simple editor plus a library of stock material. Templa
 
 - [Excalidraw](https://excalidraw.com) - An open-source whiteboard with a hand-drawn look.
 - [tldraw](https://www.tldraw.com) - A quick, free whiteboard in the browser.
+- [DrawMini](https://drawmini.com) - A free Paint 11 style sketching and drawing editor in the browser, with layers, local autosave and PNG export, no account needed.
 
 ## Photographs
 
